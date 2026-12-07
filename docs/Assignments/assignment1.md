@@ -35,6 +35,7 @@ Tasks that must be completed:
 You will create a submission document that will be uploaded to the Assignment 1 submission page on blackboard by the due date. Late submissions will receive a penalty of 25% per day.
 
 The document must include the following screenshots:
+- The VM details screen for deb-router-3 and your new client VM showing that they are not connected to the host system.
 - The IP address for all NICs on deb-router-1, deb-router-3, and your new client VM. The easiest way to show this is with the output of:
 ``` bash
 ip address show

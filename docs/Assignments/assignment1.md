@@ -54,12 +54,13 @@ show ip route ospf
 - A successful ping from your new client VM to google.com
 
 **All screenshots must show your username in the terminal of the VM you are showing. Failure to do so will result in lost marks.**
-**Please ensure your submission document is clean and easy to read. All screenshots should include a label explaining what it is showing.**
+
+**Please ensure your submission document is clean and easy to read. All screenshots should include a label explaining what it is showing. Submissions with no labels will be deducted marks.**
 
 ## Assignment 1 Tips
 
 - Don't forget about the IP forward configuration on deb-router-3 (this must be done before FRR/OSPF is installed)
-- You can get FRR/OSPF installed on deb-router-3 before your disconnect it from the host system or you can use the method we used near the end of Lab 2 to get it installed on deb-router-2 if you forget to do so before you disconnected it from the host system.
+- You can get FRR/OSPF installed on deb-router-3 before your disconnect it from the host system. You can also use the method we used near the end of Lab 2 to get it installed on deb-router-2 if you forget to do so before you disconnected deb-router-3 from the host system.
 - Marks will be deducted if deb-router-3 and your new client VM are not disconnected from the host system
 - Per the instructions, you are ***not*** creating a new domain for the new 192.168.200.0/24 network. However, you ***are*** creating a new subdomain for the 192.168.175.0/24 network. Think critically about what this means for your new DNS configurations on deb-router-1, especially when it comes to the forward and reverse lookup zones.
 - There are several small configurations needed to get everything working. It is recommended you keep a running list of what you have completed and what you did to complete it while you work on this assignment in case you need to go back and fix something (these notes will also be useful on the midterm and final). That said, sometimes the fastest way to deal with something not working the way it should is to simply delete the VM and install it fresh.

@@ -78,8 +78,8 @@ Try navigating to **a2.username.mystudentproject.ca** where **username** is your
 ## Submission
 Submit screenshots showing:
 - The two instances created via Auto Scaling in EC2 (navigate to **EC2** > **Instances**)
-- Your blog posts
-- Your CNAME record
+- Your blog posts showing your a2 URL in the address bar
+- Your CNAME record 
 
 ## Rubric
 Assignment 2 is worth 10% of your Final Grade. Your submission will be graded according to the following criteria:

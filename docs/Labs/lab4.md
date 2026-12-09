@@ -646,7 +646,7 @@ sudo docker image ls
 ```
 And then run your new image: 
 ```bash
-sudo docker run -d --name clickit-game  -p 8080:80 clickit-game 
+sudo docker run -d --name clickit-game -p 8080:80 clickit-game 
 ```
 You should be met with an error saying a container network driver failed to set up. This is because our old pong container is still running and using the port we want to use. We will have to stop the pong container before we can properly set up a container for our clickit game. 
 

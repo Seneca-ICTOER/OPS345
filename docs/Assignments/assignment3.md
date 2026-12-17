@@ -1,7 +1,8 @@
 ---
 id: assignment3
 title: Assignment 3
-##sidebar_position: 3
+sidebar_position: 3
+sidebar_class_name: hidden
 description: OPS345 Assignment 3
 ---
 

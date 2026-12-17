@@ -1,7 +1,7 @@
 ---
 id: assignment3
 title: Assignment 3
-sidebar_position: 3
+##sidebar_position: 3
 description: OPS345 Assignment 3
 ---
 
@@ -134,10 +134,9 @@ You will have to create both the ".aws" directory and the "credentials" file ins
 
 This file MUST be created and populated correctly with the AWS CLI credentials of your current active learner lab session. Steps 3, 4, and 5 will simply not work without it.
 
-Another matter is HOW you will get those credentials into that file. There are several ways to accomplish this but the simplest is to use a tool you learned about in OPS145 that allows you to securely transfer files from one system to another.
-(Pro Tip: You will need to install openssh-server onto mint-client to make this work!)
+Another matter is _how_ you will get those credentials into that file. There are several ways to accomplish this but the simplest is to use a tool you learned about in OPS145 that allows you to securely transfer files from one system to another. (Pro Tip: You will need to install openssh-server onto mint-client to make this work!)
 
-**SCREENSHOT ALERT!** Take a screenshot of the output of the commands run in steps 3, 4, and 5.
+**SCREENSHOT ALERT!** Take a screenshot of the output of the commands successfully running in steps 3, 4, and 5.
 
 - For the screenshot of step 3, name the screenshot: **A2authtoken**
 - For the screenshot of step 4, name the screenshot: **A2imagetag**

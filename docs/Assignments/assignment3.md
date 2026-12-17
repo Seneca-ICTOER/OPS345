@@ -30,7 +30,7 @@ While technically possible, it is strongly recommended that you do not start thi
 
 You will be asked to take screenshots along the way in Assignment 2. Be sure to take the screenshots when told to do so and name them accordingly. Failure to do so will result in lost marks.
 
-## Part 1: Creating Your Game and Running It Locally
+## PART 1: Creating Your Game and Running It Locally
 
 Begin by opening up your mint-client. You should still have Docker and VSCode installed from lab 4. If not, install them both.
 
@@ -69,7 +69,7 @@ Do not move on to Part 2 until you have successfully completed these three items
 
 **SCREENSHOT ALERT!!** Take a screenshot showing your game successfully running in the web browser on mint-client. Make sure to show the URL field in the screenshot. Name this screenshot: **A2localcontainer**
 
-## Part 2: Uploading Your Game to AWS ECR
+## PART 2: Uploading Your Game to AWS ECR
 
 You will be using 3 services in AWS to get your game up and running on the Internet:
 

@@ -69,7 +69,7 @@ Digital reference sheets will **NOT** be allowed.
 | **Evaluation** | **Marks** |
 | -------------- | --------- |
 | Labs           | 16%       |
-| Assignment (2) | 30%       |
+| Assignment (2) | 20%       |
 | Quizzes        | 4%        |
-| Midterm Test   | 25%       |
-| Final Test     | 25%       |
+| Midterm Test   | 30%       |
+| Final Test     | 30%       |
